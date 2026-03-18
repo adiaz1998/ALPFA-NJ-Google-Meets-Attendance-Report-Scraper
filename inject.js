@@ -1,5 +1,5 @@
 function postAttendeeList(attendees, sheetName, timestamp, action) {
-    fetch('https://script.google.com/macros/s/AKfycbzvpCU4pFayAjzH_0frj_HPZjc4LzNVofIsmYX-BSW0gozO9ikMDi0aKnX6wWNxDyqP/exec', {
+    fetch('URL', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       mode: 'no-cors',
