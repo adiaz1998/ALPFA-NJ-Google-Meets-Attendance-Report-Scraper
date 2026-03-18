@@ -1,0 +1,12 @@
+{
+    "name": "ALPFA NJ Google Meets Attendance Report Scraper",
+    "description": "Automated solution to scrape attendance reports from our board meetings",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["scripting", "activeTab"],
+    "host_permissions": ["https://meet.google.com/*"],
+    "action": {
+        "default_popup": "start.html",
+        "default_icon": "alpfanj_logo.png"
+    }
+}
